@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>TradeJournal</ID>
+  <Name>商行情报时间线</Name>
+  <Author>Codex</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>按 F8 展开时间线。滚轮切换日期，悬停预览，点击选择。已知情报逐日标记涨跌，记录每日结算和个人备忘。盈亏按总资产估值变化计算。</Description>
+  <GameVersions><Version>1.0.2.2</Version></GameVersions>
+  <Assemblies><Assembly>TradeJournal.dll</Assembly></Assemblies>
+  <Capabilities/>
+</Manifest>
